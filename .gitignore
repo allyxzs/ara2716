@@ -1,0 +1,19 @@
+# ARA 2716 — Field Biologist · Reptiles
+# Local-first: keep survey data, coordinates and exports out of git
+*.local
+*.export.json
+survey-data/
+field-notes/
+photos/
+*.gpx
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.log
+coverage/
+dist/
